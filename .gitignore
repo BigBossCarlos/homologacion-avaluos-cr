@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Salvaguarda de confidencialidad: este repositorio NO lleva libros de trabajo, documentos ni datos reales.
+*.xlsm
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.pkl
+*.bas
+*.bat
+*.zip
+.env
+*.key
+datos_reales/
+privado/

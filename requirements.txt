@@ -1,0 +1,3 @@
+# El motor usa solo la biblioteca estándar de Python 3.9+.
+matplotlib>=3.7   # solo para el gráfico de la simulación
+pytest>=7         # pruebas
